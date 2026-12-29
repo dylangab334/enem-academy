@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENEM Academy</title>
+<meta name="description" content="Plataforma pessoal de estudos para o ENEM, com trilha do 9º ao 3º ano, aulas, exercícios, redação, flashcards, simulados e PDFs para imprimir. Visual de caderno e biblioteca em azul, creme e rosa antigo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-192.png"><link rel="icon" href="icone-192.png"><meta name="theme-color" content="#2f4466"></head>
+<body>
+<header class="top"><button id="menuBtn" class="ghost" aria-label="Abrir menu">☰</button><a href="#painel" class="brand">ENEM <em>Academy</em></a><span id="sync" class="sync"></span></header>
+<nav id="nav" aria-label="Áreas"></nav>
+<main id="main"><p>Abrindo seu caderno…</p></main>
+<div id="toast" role="status"></div>
+<script src="dados.js"></script><script src="pdf.js"></script><script src="app.js"></script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
+</body></html>
